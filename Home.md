@@ -39,8 +39,8 @@ CURES:
 * Favipiravir[WIP]
 * Time
 
-____
 ###Common Cold
+____
 CAUSES:
 * Air transmission
 * Vial
