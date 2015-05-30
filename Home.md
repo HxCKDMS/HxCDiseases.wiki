@@ -19,21 +19,22 @@ SIDE EFFECTS:
 * Projectile Vomiting
 * Coughing
 * Death
----
 CURES:
+---
 * Are you insane? What cure?
 ____
 ###Swine Flu
 CAUSES:
+---
 * Air transmission
 * Vial
----
 SIDE EFFECTS:
+---
 * Projectile Vomiting
 * Coughing
 * [Uncommon] Death
----
 CURES:
+---
 * Vaccine[WIP]
 * Favipiravir[WIP]
 ____
