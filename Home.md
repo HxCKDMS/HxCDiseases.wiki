@@ -10,34 +10,34 @@ NOW WITH MORE TEXTURES!
 A list of diseases you may achieve, and their causes and symptoms.(MAY BE SLIGHTLY OUTDATED AT TIMES!)
 ###Ebola
 CAUSES:
-  *Sexually Transmitted
-  *[RARE] Proximity to infected player
-  *Vial
+*Sexually Transmitted
+*[RARE] Proximity to infected player
+*Vial
 SIDE EFFECTS:
-  *Projectile Vomiting
-  *Coughing
-  *Death
+*Projectile Vomiting
+*Coughing
+*Death
 CURES:
-  *Are you insane? What cure?
+*Are you insane? What cure?
 
 ###Swine Flu
 CAUSES:
-  *Air transmission
-  *Vial
+*Air transmission
+*Vial
 SIDE EFFECTS:
-  *Projectile Vomiting
-  *Coughing
-  *[Uncommon] Death
+*Projectile Vomiting
+*Coughing
+*[Uncommon] Death
 CURES:
-  *Vaccine[WIP]
-  *Favipiravir[WIP]
+*Vaccine[WIP]
+*Favipiravir[WIP]
 
 ###Common Cold
 CAUSES:
-  *Air transmission
-  *Vial
-  *Random spread(germs)(more likely in rain!)
+*Air transmission
+*Vial
+*Random spread(germs)(more likely in rain!)
 SIDE EFFECTS:
-  *Sneezing
-  *Minor coughing
-  *[VERY EXTRAORDINARILY RARE!] Death
+*Sneezing
+*Minor coughing
+*[VERY EXTRAORDINARILY RARE!] Death
