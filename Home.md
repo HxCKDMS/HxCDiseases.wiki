@@ -10,9 +10,9 @@ NOW WITH MORE TEXTURES!
 A list of diseases you may achieve, and their causes and symptoms.(MAY BE SLIGHTLY OUTDATED AT TIMES!)
 ###Ebola
 CAUSES:
-*Sexually Transmitted
-*[RARE] Proximity to infected player
-*Vial
+* Sexually Transmitted
+* [RARE] Proximity to infected player
+* Vial
 SIDE EFFECTS:
 *Projectile Vomiting
 *Coughing
