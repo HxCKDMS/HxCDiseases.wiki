@@ -22,8 +22,9 @@ SIDE EFFECTS:
 
 CURES:
 * Are you insane? What cure?
-____
+
 ###Swine Flu
+____
 CAUSES:
 * Air transmission
 * Vial
